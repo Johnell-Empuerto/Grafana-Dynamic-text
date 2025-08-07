@@ -1,0 +1,32 @@
+{
+  "type": "panel",
+  "name": "Coding Custom Panel",
+  "id": "codingss-customs",
+  "info": {
+    "description": "A Grafana panel for rendering custom HTML, CSS, and JavaScript with query data",
+    "author": {
+      "name": "Johnell Empuerto",
+      "email": "empuertojohnellchess@gmail.com"
+    },
+    "keywords": ["panel", "html", "css", "javascript", "custom"],
+    "logos": {
+      "small": "img/logo.svg",
+      "large": "img/logo.svg"
+    },
+    "links": [],
+    "screenshots": [],
+    "version": "1.0.0",
+    "updated": "2025-08-05"
+  },
+  "dependencies": {
+    "grafanaDependency": ">=8.0.0",
+    "plugins": []
+  },
+  "includes": [
+    {
+      "type": "panel",
+      "name": "Custom Code Panel",
+      "path": "module"
+    }
+  ]
+}
