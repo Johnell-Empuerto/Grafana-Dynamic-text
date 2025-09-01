@@ -1,25 +1,25 @@
 services:
   grafana:
     user: root
-    container_name: 'npax-dynamictextnpax-panel'
+    container_name: 'codingss-customs'
 
     build:
       context: .
       args:
         grafana_image: ${GRAFANA_IMAGE:-grafana-enterprise}
-        grafana_version: ${GRAFANA_VERSION:-12.1.0}
+        grafana_version: ${GRAFANA_VERSION:-12.1.1}
         development: ${DEVELOPMENT:-false}
         anonymous_auth_enabled: ${ANONYMOUS_AUTH_ENABLED:-true}
     ports:
       - 3000:3000/tcp
     volumes:
-      - ../dist:/var/lib/grafana/plugins/npax-dynamictextnpax-panel
+      - ../dist:/var/lib/grafana/plugins/codingss-customs
       - ../provisioning:/etc/grafana/provisioning
-      - ..:/root/npax-dynamictextnpax-panel
+      - ..:/root/codingss-customs
 
     environment:
       NODE_ENV: development
-      GF_LOG_FILTERS: plugin.npax-dynamictextnpax-panel:debug
+      GF_LOG_FILTERS: plugin.codingss-customs:debug
       GF_LOG_LEVEL: debug
       GF_DATAPROXY_LOGGING: 1
-      GF_PLUGINS_ALLOW_LOADING_UNSIGNED_PLUGINS: npax-dynamictextnpax-panel
+      GF_PLUGINS_ALLOW_LOADING_UNSIGNED_PLUGINS: codingss-customs
